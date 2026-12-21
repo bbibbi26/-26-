@@ -1,4 +1,8 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>우리의 롤링페이퍼</title><meta name="claude:search" content="길드 연말 롤링페이퍼. 방문자는 문구를 감상하고 눌러서 크게 넘겨 볼 수 있으며, 주인만 문구를 적고 고칠 수 있다. 검정과 진홍의 겨울밤 분위기, 리스와 눈. rolling paper, guild year-end message board."><meta name="claude:viewport-fit-sides" content="cover"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&amp;family=Nanum+Myeongjo:wght@400;800&amp;display=swap"><style id="css">
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}[hidden]{display:none!important}</style></head><body><title>우리의 롤링페이퍼</title>
+<meta name="claude:search" content="길드 연말 롤링페이퍼. 방문자는 문구를 감상하고 눌러서 크게 넘겨 볼 수 있으며, 주인만 문구를 적고 고칠 수 있다. 검정과 진홍의 겨울밤 분위기, 리스와 눈. rolling paper, guild year-end message board.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;800&display=swap">
+<style id="css">
 /* layout: one sheet of black paper, wreath and title in the middle, messages around. single dark look */
 :root{
   color-scheme:dark;
@@ -18,20 +22,21 @@ button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px soli
 button.primary{background:var(--red);border-color:var(--red);color:#fff}
 button:disabled{opacity:.4;cursor:default}
 .top{display:flex;justify-content:flex-end;margin-bottom:12px;min-height:38px}
-.sheet{background:var(--paper);border:1px solid var(--red);outline:1px solid var(--line);outline-offset:6px;box-shadow:0 30px 70px rgba(0,0,0,.6);padding:clamp(18px,4vw,52px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row dense;gap:30px 28px;align-items:center}
-.center{grid-column:2;grid-row:2 / span 2;text-align:center;align-self:center;position:relative;width:100%;max-width:340px;justify-self:center;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:16%}
+.sheet{background:var(--paper);border:1px solid var(--red);outline:1px solid var(--line);outline-offset:6px;box-shadow:0 30px 70px rgba(0,0,0,.6);padding:clamp(14px,2.5vw,28px);display:flex;flex-direction:column;gap:12px}
+.cols{display:flex;gap:12px}
+.col{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:12px}
+.center{flex:none;align-self:center;text-align:center;position:relative;width:100%;max-width:340px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:52px}
 .center svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .center h1{font:800 clamp(24px,3vw,32px)/1.4 var(--title);margin:0;text-wrap:balance;overflow-wrap:anywhere;position:relative}
 .center p{font:400 13px/1.7 var(--serif);letter-spacing:.06em;margin:12px 0 0;color:var(--rose);overflow-wrap:anywhere;position:relative}
-.note{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:16px 6px 6px;text-align:left;font-size:17px;line-height:1.85;min-width:0;align-self:stretch;transition:background-color .2s,border-color .2s}
+.note{flex:1 0 auto;display:flex;flex-direction:column;justify-content:center;width:100%;border:1px solid var(--line);background:#19131700;padding:18px 20px;text-align:left;font-size:17px;line-height:1.85;min-width:0;transition:background-color .2s,border-color .2s}
 .note:hover{background:#21141a;border-color:var(--red)}
 .note span{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
 .note small{display:block;font-size:14px;text-align:right;margin-top:10px;color:var(--soft)}
 .c0{color:var(--ink)}.c1{color:var(--rose)}.c2{color:var(--red-bright)}.c3{color:var(--silver)}.c4{color:var(--gold)}
 .center p.guild{font-weight:700;font-size:15px;color:var(--gold);margin:0 0 10px}
 .hint{text-align:center;margin:26px 0 0;font-size:13px;color:var(--soft)}
-@media (max-width:720px){.sheet{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}.center{grid-column:1/-1;grid-row:1}.note{font-size:15px}}
-@media (max-width:480px){.sheet{grid-template-columns:minmax(0,1fr)}.note{font-size:17px}}
+@media (max-width:900px){.note{font-size:16px}}
 dialog{border:1px solid var(--red);border-radius:2px;background:var(--paper);color:var(--ink);padding:24px;width:min(560px,calc(100% - 32px));max-height:86vh;overflow:auto}
 dialog::backdrop{background:rgba(4,2,4,.82)}
 #big-text{font:400 23px/1.9 var(--serif);white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;min-height:160px}
@@ -49,10 +54,11 @@ summary{cursor:pointer}
 .savebar{position:sticky;bottom:-24px;background:var(--paper);padding-block:12px;border-top:1px solid var(--line)}
 #status{font-size:13px;color:var(--red-bright);margin:6px 0 0}
 @media (prefers-reduced-motion:reduce){.note{transition:none}.snow{animation:none}}
-</style><template id="shell">
+</style>
+<template id="shell">
 <div class="snow" aria-hidden="true"></div>
 <main class="wrap">
-  <div class="top"><button id="edit" hidden="">문구 적기</button></div>
+  <div class="top"><button id="edit" hidden>문구 적기</button></div>
   <section class="sheet" id="sheet">
     <div class="center" id="center">
       <svg id="wreath" viewBox="0 0 300 300" aria-hidden="true"></svg>
@@ -77,7 +83,10 @@ summary{cursor:pointer}
   <button id="add">문구 하나 추가</button>
   <div class="savebar"><div class="row"><button id="cancel">닫기</button><button id="save" class="primary">저장하기</button></div><p id="status" role="status"></p></div>
 </dialog>
-</template><div id="app"></div><script type="application/json" id="data">{"rev":1,"sample":false,"to":"함께한 모험가들에게","sub":"2026년의 마지막 밤을 앞두고","notes":[{"text":"언제나 따뜻한 최강 해피 크리스마스와 해피뉴이어입니당~!!\n여러분 왕 사랑(●´ω｀●)♡","name":"카츠라"},{"text":"내내 소중한 만남으로 가득한 1년이었습니다. 여러분과 나누는 시간이 이렇게 빨리 흘러 27년에 가까이 닿았네요... 최강에서 지내는 하루들이 여러분께도 제가 느끼는 것과 같이 즐겁고 따뜻했으면 합니다. 작년에 썼던 마음의 편지는 이렇게 무겁지 않았던 것 같은데 어쩐지 오늘 적는 편지는 가볍지만은 않네요. 그만큼 최강과 함께하며 자란 애정이 무거워진 탓이겠죠 ❤️❤️❤️\n늘 최강의 소중한 대원들과 오래오래 게임할 수 있길..!! 다들 건강하시고 운수대통한 2027년 보내시길 온 마음으로 바랍니다!! \n\n최 강 부대원들~~~ \n강 산이 변할때까지 !! 함께합시다~~~~!!!","name":"김삐용"},{"text":"세기말에 온 복귀유저 따뜻하게 맞아주시고 같이 어울려주셔서 부대원분들 모두에게 감사드립니다. 백은에서도 잘 부탁드립니다.","name":"브레이크에이"},{"text":"접속도 잘 안하는 날나리 간부임에도 항상 반갑게 맞이해주시는 여러분들이 좋습니다.\n\n우리 2월달부터는 꼭 매일매일 보는거에요♡♡\n\n최 : 최고의 부대를 위해\n강 : 강렬하게 게임합시다","name":"고추장삼겹살"},{"text":"어느덧 최강 부대에 들어간지 2번째 새해를 바라보고있네요. 서로 의지하고 즐겁게 같이 노는게\n항상 행복한 부대입니다. 비록 제가 부대간부의\n마음을 훔쳐서(?) 내년에 결혼을 바라 보고 있지만 다른분들도 많이 사랑합니다. 다음년도도 다들 잘 부탁드려요~~!","name":"익명 \u003c 이지만 누군지 티가 납니다"},{"text":"부대원같이 놀 시간이 부족한게 통탄스러울 뿐입니다. 자주 들어가지 못해도 가끔 접속하면 다들 항상 반갑게 맞아주셔서 감사합니다. 금방 다 끝내고 갈테니 전장좀 알려주세요.\n\n최: 최강부대입니다.\n강: 강퇴 말고 나갈 방법은 없습니다.","name":"박삼치"},{"text":"작년 이맘즈음 최강에서 만난 냑자와 가까워지기 시작했는데 올해는 벌써 리얼 결혼 준비까지 시작했네요\n최강이 만들어지기 전부터 지금까지, 함께해온 여러분들과 굉장히 엄청난 변화를 함께하고 있는 것 같아요\n이렇게 빠른 세월동안 변치않고 늘 즐겁게 게임할 수 있게 해준 부대원 여러분, 부대장님 항상 감사합니다\n항시 행복하고 건강하고 좋은 일만 가득하길 바래요","name":"네이티리'"},{"text":"솔플 위주로 게임을 하다 보니 부대원분들과 많은 이야기를 나누지는 못했지만, 항상 반갑게 인사해 주시고 따뜻한 분위기를 만들어 주셔서 감사합니다! 덕분에 혼자 게임을 하면서도 소속감을 느낄 수 있는 것 같아요ㅎㅎ\n\n다들 올 한 해 고생 많으셨고, 2027년에도 현실에서나 에오르제아에서나 행복한 일만 가득하셨으면 좋겠습니다! 앞으로도 오래오래 함께해요. 메리 크리스마스 & 새해 복 많이 받으세요! 🎄❤️","name":"중력파"}]}</script><script id="main">
+</template>
+<div id="app"></div>
+<script type="application/json" id="data">{"rev": 2, "sample": false, "to": "함께한 모험가들에게", "sub": "2026년의 마지막 밤을 앞두고", "notes": [{"text": "언제나 따뜻한 최강 해피 크리스마스와 해피뉴이어입니당~!!\n여러분 왕 사랑(●´ω｀●)♡", "name": "카츠라"}, {"text": "내내 소중한 만남으로 가득한 1년이었습니다. 여러분과 나누는 시간이 이렇게 빨리 흘러 27년에 가까이 닿았네요... 최강에서 지내는 하루들이 여러분께도 제가 느끼는 것과 같이 즐겁고 따뜻했으면 합니다. 작년에 썼던 마음의 편지는 이렇게 무겁지 않았던 것 같은데 어쩐지 오늘 적는 편지는 가볍지만은 않네요. 그만큼 최강과 함께하며 자란 애정이 무거워진 탓이겠죠 ❤️❤️❤️\n늘 최강의 소중한 대원들과 오래오래 게임할 수 있길..!! 다들 건강하시고 운수대통한 2027년 보내시길 온 마음으로 바랍니다!! \n\n최 강 부대원들~~~ \n강 산이 변할때까지 !! 함께합시다~~~~!!!", "name": "김삐용"}, {"text": "세기말에 온 복귀유저 따뜻하게 맞아주시고 같이 어울려주셔서 부대원분들 모두에게 감사드립니다. 백은에서도 잘 부탁드립니다.", "name": "브레이크에이"}, {"text": "접속도 잘 안하는 날나리 간부임에도 항상 반갑게 맞이해주시는 여러분들이 좋습니다.\n\n우리 2월달부터는 꼭 매일매일 보는거에요♡♡\n\n최 : 최고의 부대를 위해\n강 : 강렬하게 게임합시다", "name": "고추장삼겹살"}, {"text": "어느덧 최강 부대에 들어간지 2번째 새해를 바라보고있네요. 서로 의지하고 즐겁게 같이 노는게\n항상 행복한 부대입니다. 비록 제가 부대간부의\n마음을 훔쳐서(?) 내년에 결혼을 바라 보고 있지만 다른분들도 많이 사랑합니다. 다음년도도 다들 잘 부탁드려요~~!", "name": "익명 \u003c 이지만 누군지 티가 납니다"}, {"text": "부대원같이 놀 시간이 부족한게 통탄스러울 뿐입니다. 자주 들어가지 못해도 가끔 접속하면 다들 항상 반갑게 맞아주셔서 감사합니다. 금방 다 끝내고 갈테니 전장좀 알려주세요.\n\n최: 최강부대입니다.\n강: 강퇴 말고 나갈 방법은 없습니다.", "name": "박삼치"}, {"text": "작년 이맘즈음 최강에서 만난 냑자와 가까워지기 시작했는데 올해는 벌써 리얼 결혼 준비까지 시작했네요\n최강이 만들어지기 전부터 지금까지, 함께해온 여러분들과 굉장히 엄청난 변화를 함께하고 있는 것 같아요\n이렇게 빠른 세월동안 변치않고 늘 즐겁게 게임할 수 있게 해준 부대원 여러분, 부대장님 항상 감사합니다\n항시 행복하고 건강하고 좋은 일만 가득하길 바래요", "name": "네이티리'"}, {"text": "솔플 위주로 게임을 하다 보니 부대원분들과 많은 이야기를 나누지는 못했지만, 항상 반갑게 인사해 주시고 따뜻한 분위기를 만들어 주셔서 감사합니다! 덕분에 혼자 게임을 하면서도 소속감을 느낄 수 있는 것 같아요ㅎㅎ\n\n다들 올 한 해 고생 많으셨고, 2027년에도 현실에서나 에오르제아에서나 행복한 일만 가득하셨으면 좋겠습니다! 앞으로도 오래오래 함께해요. 메리 크리스마스 & 새해 복 많이 받으세요! 🎄❤️", "name": "중력파"}]}</script>
+<script id="main">
 (function(){
   var data = JSON.parse(document.getElementById('data').textContent);
   var shell = document.getElementById('shell');
@@ -107,14 +116,48 @@ summary{cursor:pointer}
 
   $('to').textContent = data.to;
   $('sub').textContent = data.sub;
+  var cards = [];
   data.notes.forEach(function(n,i){
     var b = document.createElement('button');
     b.className = 'note c' + (i % 5);
     var t = document.createElement('span'); t.textContent = n.text; b.appendChild(t);
     if(n.name){ var s = document.createElement('small'); s.textContent = '- ' + n.name; b.appendChild(s); }
     b.onclick = function(){ show(i); $('viewer').showModal(); };
-    $('sheet').appendChild(b);
+    cards.push(b);
   });
+
+  /* tiles: each message keeps its own height, goes to the emptiest column, and columns end level */
+  var sheet = $('sheet'), center = $('center'), shown = 0;
+  function columns(){ return window.innerWidth > 900 ? 3 : window.innerWidth > 600 ? 2 : 1; }
+  function layout(){
+    var count = columns(), row = document.createElement('div'), cols = [], load = [], picks = [];
+    var scroll = window.scrollY;
+    row.className = 'cols';
+    for(var c=0;c<count;c++){
+      var col = document.createElement('div'); col.className = 'col';
+      row.appendChild(col); cols.push(col); load.push(0); picks.push([]);
+    }
+    sheet.textContent = '';
+    if(count < 3) sheet.appendChild(center);
+    sheet.appendChild(row);
+    if(count === 3){ cols[1].appendChild(center); load[1] = center.offsetHeight + 12; }
+    cards.forEach(function(card){ cols[0].appendChild(card); });
+    var heights = cards.map(function(card){ return card.offsetHeight; });
+    cards.forEach(function(card){ card.remove(); });
+    var order = cards.map(function(_,i){ return i; });
+    if(count > 1) order.sort(function(a,b){ return heights[b] - heights[a] || a - b; });
+    order.forEach(function(i){
+      var k = count > 1 ? load.indexOf(Math.min.apply(null, load)) : 0;
+      picks[k].push(i); load[k] += heights[i] + 12;
+    });
+    picks.forEach(function(list,k){
+      list.sort(function(a,b){ return a - b; }).forEach(function(i){ cols[k].appendChild(cards[i]); });
+    });
+    shown = count; window.scrollTo(0, scroll);
+  }
+  layout();
+  window.addEventListener('resize', function(){ if(columns() !== shown) layout(); });
+  if(document.fonts){ document.fonts.ready.then(layout); document.fonts.addEventListener('loadingdone', layout); }
   $('hint').textContent = !data.notes.length ? '곧 따뜻한 문구가 채워져요.' : (data.sample ? '지금 보이는 건 예시 문구예요. ' : '') + '문구를 누르면 크게 볼 수 있어요.';
 
   var cur = 0;
@@ -228,4 +271,5 @@ summary{cursor:pointer}
     };
   })();
 })();
-</script></body></html>
+</script>
+</body></html>
