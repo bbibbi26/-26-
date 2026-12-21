@@ -208,7 +208,9 @@ summary{cursor:pointer}
 
   (async function(){
     /* on claude.ai: save in place. Opened as a file on the owner's computer: save as a new file. */
-    var local = location.protocol === 'file:';
+    /* a hosted copy shows the button only with #edit; saving there just downloads a file and changes nothing online */
+    var local = location.protocol === 'file:' || location.protocol === 'content:' || (!window.claude && location.hash === '#edit');
+    window.addEventListener('hashchange', function(){ if(!window.claude) location.reload(); });
     var artifact = null;
     if(!local){
       if(!window.claude || !window.claude.use) return;
