@@ -1,0 +1,238 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light}body{margin:0;font:14px system-ui,sans-serif}[hidden]{display:none!important}</style></head><body><title>우리의 롤링페이퍼</title>
+<meta name="claude:search" content="길드 연말 롤링페이퍼. 방문자는 문구를 감상하고 눌러서 크게 넘겨 볼 수 있으며, 주인만 문구를 적고 고칠 수 있다. 검정과 진홍의 겨울밤 분위기, 리스와 눈. rolling paper, guild year-end message board.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Myeongjo:wght@400;800&display=swap">
+<style id="css">
+/* layout: one sheet of black paper, wreath and title in the middle, messages around. single dark look */
+:root{
+  color-scheme:dark;
+  --night:#09070a; --glow:#3a0b12; --paper:#141013; --field:#1d171b; --ink:#ece5e1; --soft:#a89a9b; --line:#3b2a30;
+  --red:#a3152a; --red-bright:#ee6a73; --rose:#d9a4a6; --silver:#c3c4cc; --gold:#cdb184;
+  --serif:'Gowun Batang','Nanum Myeongjo','AppleMyungjo',serif; --title:'Nanum Myeongjo','Gowun Batang',serif;
+}
+*{box-sizing:border-box;word-break:keep-all}
+body{background:radial-gradient(120% 70% at 50% 0%,var(--glow),transparent 70%) var(--night);background-color:var(--night);color:var(--ink);font-family:var(--serif);min-height:100vh}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.5;
+  background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 120px 90px,#fff,transparent),radial-gradient(2px 2px at 70px 160px,rgba(255,255,255,.7),transparent),radial-gradient(1px 1px at 180px 200px,#fff,transparent);
+  background-size:230px 230px,190px 190px,310px 310px,270px 270px;animation:snow 40s linear infinite}
+@keyframes snow{to{background-position:0 920px,0 760px,0 930px,0 1080px}}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--field);color:var(--ink);border-radius:2px;padding:8px 18px}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button.primary{background:var(--red);border-color:var(--red);color:#fff}
+button:disabled{opacity:.4;cursor:default}
+.top{display:flex;justify-content:flex-end;margin-bottom:12px;min-height:38px}
+.sheet{background:var(--paper);border:1px solid var(--red);outline:1px solid var(--line);outline-offset:6px;box-shadow:0 30px 70px rgba(0,0,0,.6);padding:clamp(18px,4vw,52px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row dense;gap:30px 28px;align-items:center}
+.center{grid-column:2;grid-row:2 / span 2;text-align:center;align-self:center;position:relative;width:100%;max-width:340px;justify-self:center;aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;padding:16%}
+.center svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.center h1{font:800 clamp(24px,3vw,32px)/1.4 var(--title);margin:0;text-wrap:balance;overflow-wrap:anywhere;position:relative}
+.center p{font:400 13px/1.7 var(--serif);letter-spacing:.06em;margin:12px 0 0;color:var(--rose);overflow-wrap:anywhere;position:relative}
+.note{border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:16px 6px 6px;text-align:left;font-size:17px;line-height:1.85;min-width:0;align-self:stretch;transition:background-color .2s,border-color .2s}
+.note:hover{background:#21141a;border-color:var(--red)}
+.note span{display:block;white-space:pre-wrap;overflow-wrap:anywhere}
+.note small{display:block;font-size:14px;text-align:right;margin-top:10px;color:var(--soft)}
+.c0{color:var(--ink)}.c1{color:var(--rose)}.c2{color:var(--red-bright)}.c3{color:var(--silver)}.c4{color:var(--gold)}
+.center p.guild{font-weight:700;font-size:15px;color:var(--gold);margin:0 0 10px}
+.hint{text-align:center;margin:26px 0 0;font-size:13px;color:var(--soft)}
+@media (max-width:720px){.sheet{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}.center{grid-column:1/-1;grid-row:1}.note{font-size:15px}}
+@media (max-width:480px){.sheet{grid-template-columns:minmax(0,1fr)}.note{font-size:17px}}
+dialog{border:1px solid var(--red);border-radius:2px;background:var(--paper);color:var(--ink);padding:24px;width:min(560px,calc(100% - 32px));max-height:86vh;overflow:auto}
+dialog::backdrop{background:rgba(4,2,4,.82)}
+#big-text{font:400 23px/1.9 var(--serif);white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;min-height:160px}
+#big-name{font:400 17px var(--serif);text-align:right;margin:0 0 20px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+#editor h2{font:800 24px var(--title);margin:0 0 14px}
+label{display:block;font-size:13px;color:var(--soft);margin-bottom:10px}
+input,textarea{display:block;width:100%;font:16px var(--serif);color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:2px;padding:8px 10px;margin-top:4px}
+textarea{resize:vertical}
+.item{border-top:1px solid var(--line);padding-block:12px}
+.item .row{justify-content:flex-end}
+.item button{padding:4px 12px;font-size:13px}
+details{margin-block:12px}
+summary{cursor:pointer}
+.savebar{position:sticky;bottom:-24px;background:var(--paper);padding-block:12px;border-top:1px solid var(--line)}
+#status{font-size:13px;color:var(--red-bright);margin:6px 0 0}
+@media (prefers-reduced-motion:reduce){.note{transition:none}.snow{animation:none}}
+</style>
+<template id="shell">
+<div class="snow" aria-hidden="true"></div>
+<main class="wrap">
+  <div class="top"><button id="edit" hidden>문구 적기</button></div>
+  <section class="sheet" id="sheet">
+    <div class="center" id="center">
+      <svg id="wreath" viewBox="0 0 300 300" aria-hidden="true"></svg>
+      <p class="guild">자유부대 「최강」</p><h1 id="to"></h1><p id="sub"></p>
+    </div>
+  </section>
+  <p class="hint" id="hint"></p>
+</main>
+<dialog id="viewer" aria-label="문구 크게 보기">
+  <p id="big-text"></p><p id="big-name"></p>
+  <div class="row"><button id="prev">이전</button><button id="close">닫기</button><button id="next">다음</button></div>
+</dialog>
+<dialog id="editor" aria-label="문구 적기">
+  <h2>문구 적기</h2>
+  <label>가운데 제목<input id="f-to"></label>
+  <label>작은 글씨 (행사 이름, 날짜 등)<input id="f-sub"></label>
+  <details><summary>여러 개 한 번에 붙여넣기</summary>
+    <label>문구 사이는 한 줄 비우고, 이름은 마지막 줄에 "- 이름"으로 적어 주세요.<textarea id="bulk" rows="6"></textarea></label>
+    <button id="bulk-add">목록에 넣기</button>
+  </details>
+  <div id="items"></div>
+  <button id="add">문구 하나 추가</button>
+  <div class="savebar"><div class="row"><button id="cancel">닫기</button><button id="save" class="primary">저장하기</button></div><p id="status" role="status"></p></div>
+</dialog>
+</template>
+<div id="app"></div>
+<script type="application/json" id="data">{"rev": 0, "sample": true, "to": "함께한 모험가들에게", "sub": "2026년의 마지막 밤을 앞두고", "notes": [{"text": "올 한 해도 같이 모험해 줘서 고마워요.\n내년에도 잘 부탁해요.", "name": "예시 1"}, {"text": "늦은 밤 레이드, 끝까지 함께해 줘서 든든했어요.", "name": "예시 2"}, {"text": "접속하면 먼저 인사해 주던 게 참 좋았어요.", "name": "예시 3"}, {"text": "전멸해도 웃어넘기던 분위기 덕분에 버텼습니다.", "name": "예시 4"}, {"text": "바쁜 현생 속에서도 건강 먼저 챙기기로 해요.", "name": "예시 5"}, {"text": "처음 들어왔을 때 챙겨 준 것, 아직 기억해요.", "name": "예시 6"}, {"text": "내년에도 하우스에서 느긋하게 수다 떨어요.", "name": "예시 7"}, {"text": "한 해 동안 수고 많았습니다. 새해 복 많이 받으세요.", "name": "예시 8"}]}</script>
+<script id="main">
+(function(){
+  var data = JSON.parse(document.getElementById('data').textContent);
+  var shell = document.getElementById('shell');
+  document.getElementById('app').appendChild(shell.content.cloneNode(true));
+  var $ = function(id){ return document.getElementById(id); };
+  var DRAFT = 'rolling-draft';
+
+  /* wreath: fir needles and berries around the title, same shape on every visit */
+  (function(){
+    var seed = 14, out = '';
+    function rnd(){ seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+    function pt(a,r){ return [(150 + Math.cos(a)*r).toFixed(1), (150 + Math.sin(a)*r).toFixed(1)]; }
+    for(var i=0;i<520;i++){
+      var a = i/520*Math.PI*2, r = 126 + rnd()*14, p = pt(a,r);
+      var q = pt(a + 0.07 + rnd()*0.06, r + (rnd()-0.5)*26);
+      out += '<path d="M'+p+'L'+q+'" stroke="'+['#2f3a33','#44524a','#5b1620','#7c1a28'][Math.floor(rnd()*4)]+'" stroke-width="1.3" stroke-linecap="round"/>';
+    }
+    for(var k=0;k<11;k++){
+      var b = k/11*Math.PI*2 + rnd()*0.3;
+      for(var j=0;j<3;j++){
+        var c = pt(b + (j-1)*0.04, 130 + rnd()*9);
+        out += '<circle cx="'+c[0]+'" cy="'+c[1]+'" r="'+(3+rnd()*2).toFixed(1)+'" fill="#c01f35"/>';
+      }
+    }
+    $('wreath').innerHTML = out;
+  })();
+
+  $('to').textContent = data.to;
+  $('sub').textContent = data.sub;
+  data.notes.forEach(function(n,i){
+    var b = document.createElement('button');
+    b.className = 'note c' + (i % 5);
+    var t = document.createElement('span'); t.textContent = n.text; b.appendChild(t);
+    if(n.name){ var s = document.createElement('small'); s.textContent = '- ' + n.name; b.appendChild(s); }
+    b.onclick = function(){ show(i); $('viewer').showModal(); };
+    $('sheet').appendChild(b);
+  });
+  $('hint').textContent = !data.notes.length ? '곧 따뜻한 문구가 채워져요.' : (data.sample ? '지금 보이는 건 예시 문구예요. ' : '') + '문구를 누르면 크게 볼 수 있어요.';
+
+  var cur = 0;
+  function show(i){
+    var len = data.notes.length; cur = (i + len) % len;
+    var n = data.notes[cur];
+    $('big-text').textContent = n.text;
+    $('big-text').className = $('big-name').className = 'c' + (cur % 5);
+    $('big-name').textContent = n.name ? '- ' + n.name : '';
+  }
+  $('prev').onclick = function(){ show(cur-1); };
+  $('next').onclick = function(){ show(cur+1); };
+  $('close').onclick = function(){ $('viewer').close(); };
+  $('viewer').addEventListener('keydown', function(e){
+    if(e.key === 'ArrowLeft') show(cur-1);
+    if(e.key === 'ArrowRight') show(cur+1);
+  });
+
+  /* editing: shown only to the owner */
+  var work = null;
+  function keep(){ try{ localStorage.setItem(DRAFT, JSON.stringify(work)); }catch(e){} }
+  function el(tag, props){ var e = document.createElement(tag); Object.assign(e, props || {}); return e; }
+  function drawItems(){
+    $('items').textContent = '';
+    work.notes.forEach(function(n,i){
+      var box = el('div',{className:'item'});
+      var l1 = el('label',{textContent:'문구 ' + (i+1)});
+      var ta = el('textarea',{id:'t'+i, rows:3, value:n.text});
+      ta.oninput = function(){ n.text = ta.value; keep(); }; l1.appendChild(ta);
+      var l2 = el('label',{textContent:'이름 (비워도 돼요)'});
+      var nm = el('input',{id:'n'+i, value:n.name});
+      nm.oninput = function(){ n.name = nm.value; keep(); }; l2.appendChild(nm);
+      var row = el('div',{className:'row'});
+      var up = el('button',{textContent:'위로', disabled:i===0});
+      up.onclick = function(){ work.notes.splice(i-1,0,work.notes.splice(i,1)[0]); keep(); drawItems(); };
+      var del = el('button',{textContent:'삭제'});
+      del.onclick = function(){
+        if(del.textContent === '삭제' && n.text.trim()){ del.textContent = '한 번 더 누르면 삭제'; return; }
+        work.notes.splice(i,1); keep(); drawItems();
+      };
+      row.append(up, del); box.append(l1, l2, row); $('items').appendChild(box);
+    });
+  }
+  function openEditor(){
+    var draft = null;
+    try{ draft = JSON.parse(localStorage.getItem(DRAFT)); }catch(e){}
+    if(draft && draft.rev === data.rev) work = draft;
+    else {
+      work = JSON.parse(JSON.stringify(data));
+      if(work.sample){ work.notes = [{text:'',name:''}]; }
+    }
+    $('f-to').value = work.to; $('f-sub').value = work.sub; $('status').textContent = '';
+    drawItems(); $('editor').showModal();
+  }
+  $('f-to').oninput = function(){ work.to = this.value; keep(); };
+  $('f-sub').oninput = function(){ work.sub = this.value; keep(); };
+  $('add').onclick = function(){ work.notes.push({text:'',name:''}); keep(); drawItems(); $('t'+(work.notes.length-1)).focus(); };
+  $('bulk-add').onclick = function(){
+    var added = $('bulk').value.replace(/\r/g,'').split(/\n\s*\n/).map(function(block){
+      var lines = block.trim().split('\n'), name = '';
+      var m = lines.length > 1 && lines[lines.length-1].match(/^\s*[-–—]\s*(.+)$/);
+      if(m){ name = m[1].trim(); lines.pop(); }
+      return {text:lines.join('\n').trim(), name:name};
+    }).filter(function(n){ return n.text; });
+    if(!added.length) return;
+    work.notes = work.notes.filter(function(n){ return n.text.trim(); }).concat(added);
+    $('bulk').value = ''; keep(); drawItems();
+  };
+  $('cancel').onclick = function(){ $('editor').close(); };
+
+  function compose(next){
+    var json = JSON.stringify(next).replace(/</g,'\\u003c');
+    var reset = ':root{color-scheme:light;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
+    var head = Array.from(document.querySelectorAll('meta[name^="claude:"]')).map(function(m){ return m.outerHTML; }).join('');
+    var font = document.querySelector('link[href^="https://fonts.googleapis.com"]').outerHTML;
+    return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>' + reset + '</style></head><body>'
+      + '<title>우리의 롤링페이퍼</title>' + head + font
+      + '<style id="css">' + $('css').textContent + '</style>'
+      + '<template id="shell">' + shell.innerHTML + '</template><div id="app"></div>'
+      + '<script type="application/json" id="data">' + json + '</scr' + 'ipt>'
+      + '<script id="main">' + $('main').textContent + '</scr' + 'ipt></body></html>';
+  }
+
+  (async function(){
+    /* on claude.ai: save in place. Opened as a file on the owner's computer: save as a new file. */
+    var local = location.protocol === 'file:';
+    var artifact = null;
+    if(!local){
+      if(!window.claude || !window.claude.use) return;
+      artifact = await window.claude.use('artifact');
+      var user = await window.claude.use('user');
+      if(!artifact || !(user && await user.isOwner())) return;
+    }
+    $('edit').hidden = false;
+    $('edit').onclick = openEditor;
+    $('save').onclick = async function(){
+      var notes = work.notes.filter(function(n){ return n.text.trim(); });
+      if(!notes.length){ $('status').textContent = '문구를 하나 이상 적어 주세요.'; return; }
+      var next = {rev:data.rev+1, sample:false, to:work.to, sub:work.sub, notes:notes};
+      if(local){
+        var link = el('a',{href:URL.createObjectURL(new Blob([compose(next)],{type:'text/html'})), download:'index.html'});
+        document.body.appendChild(link); link.click(); link.remove();
+        $('status').textContent = '새 index.html을 내려받았어요. 그 파일을 열어 확인해 주세요.';
+        return;
+      }
+      $('save').disabled = true; $('status').textContent = '저장하는 중이에요.';
+      try{ await artifact.publish(compose(next)); $('status').textContent = '저장했어요.'; }
+      catch(e){ $('status').textContent = '저장하지 못했어요. 적은 내용은 이 브라우저에 남겨 두었으니 새로고침한 뒤 다시 저장해 주세요.'; $('save').disabled = false; }
+    };
+  })();
+})();
+</script>
+</body></html>
